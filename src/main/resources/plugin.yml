@@ -1,0 +1,13 @@
+name: TotemSMP
+version: '1.0'
+main: me.totemsmp.TotemSMP
+api-version: '26.3'
+
+commands:
+  totem:
+    description: TotemSMP commands
+    usage: "/totem list  |  /totem give <player> <type>"
+
+permissions:
+  totemsmp.admin:
+    default: op
